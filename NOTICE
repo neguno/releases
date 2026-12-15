@@ -1,0 +1,10 @@
+Neguno
+Copyright 2026 Neguno Contributors. All Rights Reserved.
+
+Official binary releases are distributed at:
+https://github.com/neguno/releases
+
+See LICENSE for the Neguno End-User License Agreement.
+Third-party open-source components bundled or statically/dynamically linked with
+Neguno are listed in THIRD_PARTY_LICENSES.txt and in vendor/ (CodeMirror,
+marked, DOMPurify, Inter, Geist Mono).

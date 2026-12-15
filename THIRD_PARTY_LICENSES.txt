@@ -1,0 +1,71 @@
+Neguno — Third-Party Software Notices and Licenses
+===================================================
+
+Neguno itself is proprietary software distributed under an All Rights Reserved
+End-User License Agreement (see LICENSE). Packaged desktop installers and binary
+archives include the following third-party components under their respective
+open-source licenses:
+
+1. Native Inference Engine
+--------------------------
+- llama.cpp (v1.1.1, downloaded and built from source via CMakeLists.txt)
+  License: MIT License (see llama.cpp-LICENSE alongside installed binaries)
+
+2. Vendored Frontend Libraries & Fonts (vendor/)
+------------------------------------------------
+- CodeMirror (5.65.20)
+  License: MIT License — see vendor/codemirror/LICENSE
+- marked (18.4.1)
+  License: MIT License — see vendor/marked/LICENSE.md
+- DOMPurify (3.5.1)
+  License: Dual-licensed under Apache-2.0 or MPL-2.0; used and redistributed
+  here under the Apache License 2.0 — see vendor/dompurify/LICENSE
+- Inter (4.001) & Geist Mono fonts
+  License: SIL Open Font License, Version 1.1 — see vendor/fonts/NOTICE and
+  vendor/fonts/OFL-1.1.txt
+
+3. Desktop Application Shell (desktop/)
+---------------------------------------
+- Tauri / tauri-build / @tauri-apps/cli (2.13.x)
+  License: MIT OR Apache-2.0
+- libc
+  License: MIT OR Apache-2.0
+- objc2 / block2 / objc2-foundation (macOS WKWebView dialogs)
+  License: MIT (see Cargo.lock / crate manifests for transitive Rust crates,
+  all permissive MIT/Apache-2.0/BSD/ISC/Unicode/Zlib)
+
+4. Standalone Python Runtime & Python Dependencies (packaged builds)
+--------------------------------------------------------------------
+- python-build-standalone / CPython (3.14.11)
+  License: Python Software Foundation License Version 2 (PSF-2.0); includes
+  bundled OpenSSL (Apache-2.0) and standard C/runtime libraries under their
+  permissive licenses.
+- psutil
+  License: BSD-3-Clause
+- huggingface_hub
+  License: Apache-2.0
+- Apple Silicon macOS optional/packaged packages (build_macos_dmg.sh):
+  - mlx / mlx-lm / mlx-vlm / mflux — MIT License
+  - safetensors / tokenizers / transformers / hf-xet — Apache-2.0
+  - certifi — MPL-2.0 (source: https://github.com/certifi/python-certifi)
+  - tqdm — MPL-2.0 AND MIT (source: https://github.com/tqdm/tqdm)
+  - numpy / pillow / packaging / PyYAML / httpx / urllib3 and transitive deps —
+    permissive BSD/MIT/Apache-2.0/PSF licenses (0 GPL/AGPL packages bundled)
+
+5. Optional External Components (NOT Bundled)
+---------------------------------------------
+The following are NOT included in Neguno packages or installers. If a user
+chooses to download or install them through Neguno's confirmation prompts, they
+are governed by their own upstream licenses and terms:
+- User-selected local LLM weights and image/draft weights (Hugging Face, etc.)
+- Blender 4.5 LTS (GNU General Public License; downloaded separately on demand)
+- Splash (installed separately via Homebrew on Apple Silicon)
+- Strata (installed separately from official upstream releases)
+
+6. Network API Usage Notice
+---------------------------
+- Web search uses public DuckDuckGo, Mojeek, Bing, and Wikipedia pages on user
+  consent.
+- Weather tools use Open-Meteo's public endpoints, which are free for eligible
+  non-commercial use only. Commercial distributions or deployments must remove,
+  replace, or obtain a commercial license for Open-Meteo weather access.

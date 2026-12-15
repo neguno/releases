@@ -1,0 +1,53 @@
+Neguno End-User License Agreement (All Rights Reserved)
+=======================================================
+
+Copyright (c) 2026 Neguno Contributors. All Rights Reserved.
+
+1. License Grant (Official Binaries Only)
+Subject to your compliance with this Agreement, Neguno Contributors grant you
+a limited, non-exclusive, non-transferable, non-sublicensable, revocable
+license to download, install, and run unmodified official Neguno executable
+distributions ("Software") on hardware you own or control, solely for your
+personal evaluation or internal professional/business work.
+
+2. Reserved Source & Redistribution Restrictions
+Except to the extent expressly permitted by applicable open-source third-party
+licenses listed in THIRD_PARTY_LICENSES.txt or mandatory applicable law, all
+title, ownership, copyright, and intellectual property rights in Neguno source
+code, documentation, branding, and installers remain exclusively with Neguno
+Contributors. Without prior written permission from Neguno Contributors, you
+may NOT:
+- Copy, publish, mirror, redistribute, sell, rent, lease, or sublicense Neguno
+  source code or installers;
+- Modify, translate, fork, repackage, or create derivative works of Neguno; or
+- Remove or alter any copyright, trademark, EULA, or third-party attribution
+  notices.
+
+3. Third-Party Components
+Neguno bundles open-source third-party software components governed by their
+respective licenses (MIT, Apache-2.0, BSD, PSF-2.0, SIL OFL 1.1, and MPL-2.0),
+as detailed in THIRD_PARTY_LICENSES.txt and the vendor/ directory. Nothing in
+this Agreement restricts rights granted directly to you under those third-party
+licenses with respect to those standalone components. Optional external tools and
+model weights (including Blender, Splash, Strata, and Hugging Face models) are
+not bundled and remain subject to their own upstream licenses.
+
+4. Trademarks
+"Neguno" and the Neguno logo are proprietary marks of Neguno Contributors. No
+trademark license is granted except as necessary to describe unmodified copies
+accurately.
+
+5. Disclaimer of Warranty ("AS IS")
+THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY
+KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, OR NON-INFRINGEMENT.
+YOU ARE SOLELY RESPONSIBLE FOR REVIEWING MODEL OUTPUTS, FILE EDITS, TERMINAL
+COMMANDS, AND WEB REQUESTS BEFORE APPROVING OR RUNNING THEM.
+
+6. Limitation of Liability
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL NEGUNO
+CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL,
+EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING LOSS OF DATA, CODE, PROFITS,
+GOODWILL, SYSTEM INSTABILITY, OR WORK STOPPAGE) ARISING OUT OF OR IN CONNECTION
+WITH USE OF OR INABILITY TO USE THE SOFTWARE, EVEN IF ADVISED OF THE
+POSSIBILITY OF SUCH DAMAGES.
