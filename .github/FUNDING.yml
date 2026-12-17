@@ -1,0 +1,17 @@
+# .github/FUNDING.yml
+# Place this file on the default branch of `neguno/releases`
+# (or in `neguno/.github` to apply it across all public repos in the org).
+
+github: [neguno]
+
+# Optional: uncomment any external funding platforms you also use
+# (use a single username/slug per platform):
+# ko_fi: your_kofi_username
+# open_collective: your_collective_slug
+# patreon: your_patreon_username
+# buy_me_a_coffee: your_bmac_username
+# polar: your_polar_username
+# liberapay: your_liberapay_username
+
+# Optional: up to 4 full URLs (wrap in quotes because of the colon):
+# custom: ["https://neguno.example.com/sponsor"]
