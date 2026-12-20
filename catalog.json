@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T03:33:49Z",
+  "updated_at": "2026-12-20T12:23:27Z",
   "hardware_tiers": {
     "lightweight": "Lightweight (8\u201316 GB)",
     "mid": "Mid-range (24\u201336 GB)",
@@ -75,12 +75,12 @@
       "min_memory_gb": 36
     },
     {
-      "id": "mlx-community/Muse-Glimmer-30B-4bit",
+      "id": "mlx-community/Muse-Glimmer-1.5-30B-MLX-4bit",
       "backend": "mlx",
-      "name": "Muse Glimmer 30B (4-bit)",
-      "size": "19.4 GB",
+      "name": "Muse Glimmer 1.5 30B (4-bit)",
+      "size": "19.5 GB",
       "license": "Apache-2.0",
-      "bytes": 19414804113,
+      "bytes": 19542761697,
       "tier": "mid",
       "tier_label": "Mid-range (24\u201336 GB)",
       "min_memory_gb": 36
@@ -232,13 +232,13 @@
       "min_memory_gb": 24
     },
     {
-      "id": "ggml-org/Muse-Glimmer-30B-GGUF",
+      "id": "ggml-org/Muse-Glimmer-1.5-30B-GGUF",
       "backend": "gguf",
-      "name": "Muse Glimmer 30B (Q4_K_M)",
-      "filename": "Muse-Glimmer-30B-Q4_K_M.gguf",
+      "name": "Muse Glimmer 1.5 30B (Q4_K_M)",
+      "filename": "Muse-Glimmer-1.5-30B-Q4_K_M.gguf",
       "size": "19.2 GB",
       "license": "Apache-2.0",
-      "bytes": 19246215104,
+      "bytes": 19246235712,
       "tier": "mid",
       "tier_label": "Mid-range (24\u201336 GB)",
       "min_memory_gb": 32
